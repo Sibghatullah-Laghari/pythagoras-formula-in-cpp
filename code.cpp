@@ -4,7 +4,7 @@
  * Last updated: 2026-07-18
  *
  * Formula: h = sqrt(p² + b²)
- * where p = perpendicular, b = base, h = hypotenuse.
+ * where p = perpendicular, b = base, h = hypotenuse..
  *
  * Possible improvements:
  *   - Validate input (non-negative numbers).
